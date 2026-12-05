@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Submit a UACE 2026 candidate or parent enquiry.">
+  <title>Help Desk | UNEB UACE 2026 Candidate Support Portal</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="container">
+      <p class="eyebrow">Candidate and parent information</p>
+      <h1>UNEB UACE 2026 Candidate Support Portal</h1>
+      <nav aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="timetable.html">Timetable</a></li>
+          <li><a href="helpdesk.html" aria-current="page">Help Desk</a></li>
+          <li><a href="exam-rules.html">Examination Rules</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <section class="intro">
+      <h2>Candidate and parent help desk</h2>
+      <p>Complete the form below with accurate information. Do not include passwords, payment details or other confidential information.</p>
+    </section>
+
+    <section class="panel form-panel">
+      <form action="#" method="get">
+        <div class="form-grid">
+          <div class="form-field">
+            <label for="fullname">Full name <span aria-hidden="true">*</span></label>
+            <input type="text" id="fullname" name="fullname" autocomplete="name" required>
+          </div>
+          <div class="form-field">
+            <label for="email">Email address <span aria-hidden="true">*</span></label>
+            <input type="email" id="email" name="email" autocomplete="email" required>
+          </div>
+          <div class="form-field">
+            <label for="telephone">Telephone number <span aria-hidden="true">*</span></label>
+            <input type="tel" id="telephone" name="telephone" autocomplete="tel" pattern="\+?[0-9 ()-]{9,16}" title="Enter 9 to 16 digits; spaces, brackets, hyphens and an optional leading plus are allowed." required>
+          </div>
+          <div class="form-field">
+            <label for="index-number">UACE index number <span aria-hidden="true">*</span></label>
+            <!-- Prototype pattern:  U followed by 6 digits, a slash, then 3 digits (example: U123456/001). Replace with UNEB's confirmed current index format if different. -->
+            <input type="text" id="index-number" name="index_number" placeholder="U123456/001" pattern="U[0-9]{6}/[0-9]{3}" title="Use U followed by 6 digits, a slash, then 3 digits, e.g. U123456/001." required>
+          </div>
+          <div class="form-field">
+            <label for="district">District <span aria-hidden="true">*</span></label>
+            <select id="district" name="district" required>
+              <option value="">Select your district</option>
+              <option>Kampala</option>
+              <option>Wakiso</option>
+              <option>Mukono</option>
+              <option>Kayunga</option>
+              <option>Jinja</option>
+              <option>Gulu</option>
+              <option>Mbarara</option>
+              <option>Mbale</option>
+            </select>
+          </div>
+        </div>
+
+        <fieldset>
+          <legend>Who is making the enquiry? <span aria-hidden="true">*</span></legend>
+          <label class="choice"><input type="radio" name="person_type" value="Candidate" required> Candidate</label>
+          <label class="choice"><input type="radio" name="person_type" value="Parent"> Parent</label>
+          <label class="choice"><input type="radio" name="person_type" value="School"> School</label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Topic of enquiry (select all that apply) <span aria-hidden="true">*</span></legend>
+          <label class="choice"><input type="checkbox" name="topic" value="Timetable"> Timetable or paper date</label>
+          <label class="choice"><input type="checkbox" name="topic" value="Exam requirements"> Items allowed in the examination room</label>
+          <label class="choice"><input type="checkbox" name="topic" value="Malpractice"> Reporting examination malpractice</label>
+          <label class="choice"><input type="checkbox" name="topic" value="Registration"> Registration or index number</label>
+          <label class="choice"><input type="checkbox" name="topic" value="Other"> Other enquiry</label>
+          <p class="field-hint">Select at least one topic before submitting.</p>
+        </fieldset>
+
+        <div class="form-field">
+          <label for="message">Your message <span aria-hidden="true">*</span></label>
+          <textarea id="message" name="message" rows="6" minlength="10" required placeholder="Write your question or concern here..."></textarea>
+        </div>
+
+        <div class="form-actions">
+          <button class="submit-button" type="submit">Submit enquiry</button>
+          <a class="external-button" href="https://uneb.ac.ug" target="_blank" rel="noopener noreferrer">UNEB SITE</a>
+        </div>
+        <p class="field-hint">Prototype note: this form demonstrates HTML validation only. A server-side endpoint and privacy notice must be configured before it can securely deliver enquiries to UNEB.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p><strong>Portal support:</strong> Replace this demonstration contact with the authorised UNEB help-desk telephone number and email before publication.</p>
+      <p><strong>Email:</strong> support@example.org &nbsp; | &nbsp; <strong>Telephone:</strong> +256 (0) 000 000 000</p>
+      <p><strong>Physical address:</strong> UNEB, Ntinda, Kampala, Uganda (confirm the current official visitor address before publishing).</p>
+      <p class="copyright">&copy; 2026 UNEB UACE Candidate Support Portal — Prototype for educational use.</p>
+    </div>
+  </footer>
+</body>
+</html>

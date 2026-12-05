@@ -1,0 +1,116 @@
+/* Shared styles for every page in the UNEB UACE 2026 portal prototype. */
+:root {
+  --navy: #12345a;
+  --blue: #1d5b8f;
+  --gold: #f0b429;
+  --ink: #243447;
+  --paper: #f3f6f9;
+  --white: #ffffff;
+  --line: #cbd5df;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+  color: var(--ink);
+  background: var(--paper);
+}
+.container { width: min(1100px, 92%); margin: 0 auto; }
+.site-header {
+  background: var(--navy);
+  color: var(--white);
+  padding: 1.5rem 0 0;
+  border-bottom: 5px solid var(--gold);
+}
+.site-header h1 { margin: 0 0 1.2rem; color: var(--white); font-size: clamp(1.55rem, 4vw, 2.35rem); line-height: 1.2; }
+.eyebrow { margin: 0 0 .4rem; color: #dbeafe; text-transform: uppercase; letter-spacing: .08em; font-size: .78rem; }
+h2, h3 { color: var(--navy); line-height: 1.25; }
+h2 { margin-top: 0; }
+.nav-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .35rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.nav-list a {
+  display: block;
+  padding: .75rem 1rem;
+  color: var(--white);
+  text-decoration: none;
+  font-weight: 700;
+  border-radius: .35rem .35rem 0 0;
+}
+.nav-list a:hover, .nav-list a:focus-visible, .nav-list a[aria-current="page"] {
+  color: var(--navy);
+  background: var(--gold);
+}
+main { padding-top: 1.5rem; padding-bottom: 2.5rem; }
+.intro, .panel, .notice {
+  background: var(--white);
+  padding: 1.35rem;
+  margin: 0 0 1.25rem;
+  border: 1px solid var(--line);
+  border-radius: .55rem;
+  box-shadow: 0 2px 7px rgba(20, 45, 70, .05);
+}
+.intro { border-left: 5px solid var(--blue); }
+.steps-list li, .square-list li { margin-bottom: .55rem; padding-left: .2rem; }
+.square-list { list-style-type: square; }
+.notice { border-left: 5px solid var(--gold); }
+.notice-inline { padding: .8rem 1rem; background: #fff8e5; border-left: 4px solid var(--gold); }
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; background: var(--white); min-width: 720px; }
+caption { caption-side: top; text-align: left; font-weight: 700; padding: .75rem 0; color: var(--navy); }
+th, td { border: 1px solid #8293a5; padding: .75rem; text-align: left; vertical-align: top; }
+thead th { background: var(--blue); color: var(--white); font-weight: 700; }
+tbody tr:nth-child(even) { background: #eaf1f7; }
+tbody tr:nth-child(odd) { background: #ffffff; }
+.form-panel { max-width: 850px; }
+.form-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+.form-field { margin-bottom: 1rem; }
+label, legend { font-weight: 700; }
+input:not([type="radio"]):not([type="checkbox"]), select, textarea {
+  display: block;
+  width: 100%;
+  margin-top: .35rem;
+  padding: .7rem;
+  border: 1px solid #9aaaba;
+  border-radius: .3rem;
+  background: #fff;
+  color: var(--ink);
+  font: inherit;
+}
+input:focus, select:focus, textarea:focus { outline: 3px solid #9ac5e8; outline-offset: 1px; }
+fieldset { margin: 0 0 1.2rem; padding: 1rem; border: 1px solid var(--line); border-radius: .35rem; }
+.choice { display: inline-flex; align-items: center; gap: .4rem; margin: .5rem 1rem .2rem 0; font-weight: 400; }
+.choice input { accent-color: var(--blue); }
+.field-hint { color: #526273; font-size: .9rem; }
+.form-actions { display: flex; flex-wrap: wrap; gap: .8rem; align-items: center; margin: 1rem 0; }
+.submit-button, .external-button {
+  display: inline-block;
+  border: 0;
+  border-radius: .35rem;
+  padding: .75rem 1.15rem;
+  font: inherit;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+}
+.submit-button { color: #fff; background: var(--blue); }
+.submit-button:hover { background: var(--navy); }
+.external-button { color: var(--navy); background: var(--gold); }
+.external-button:hover { background: #ffd36a; }
+.site-footer { background: #102a46; color: #e7eef5; padding: 1.5rem 0; font-size: .92rem; }
+.site-footer p { margin: .35rem 0; }
+.copyright { border-top: 1px solid #496078; margin-top: 1rem !important; padding-top: .8rem; }
+.skip-link { position: absolute; left: -9999px; top: 0; background: #fff; padding: .5rem; z-index: 10; }
+.skip-link:focus { left: .5rem; }
+@media (max-width: 650px) {
+  .form-grid { grid-template-columns: 1fr; }
+  .nav-list a { padding: .65rem .7rem; }
+  .intro, .panel, .notice { padding: 1rem; }
+}
